@@ -1,0 +1,271 @@
+   * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Noto Sans', sans-serif;
+      color: white;
+      background-color: black;
+    }
+
+    .header {
+      background: url("/images/bg1.png") no-repeat center center/cover;
+      height: 100vh;
+      position: relative;
+    }
+
+    .header::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      height: 100%;
+      width: 100%;
+      background: rgba(0,0,0,0.6);
+      z-index: 1;
+    }
+
+
+    .navbar {
+      background: transparent !important;
+      position: relative;
+      z-index: 2;
+      padding: 20px 60px;
+    }
+
+    .navbar img {
+      height: 40px;
+      margin-left: 100px;
+    }
+
+    .custom-btn {
+      color: #fff;
+      background-color: #e50914;
+      font-weight: 600;
+      padding: 6px 16px;
+      border: none;
+      border-radius: 4px;
+    }
+
+    .custom-btn:hover {
+      background-color: #f40612;
+    }
+
+    .custom-btn2 {
+      color: #fff;
+      background-color: rgba(0,0,0,0.6);
+      border: 1px solid #fff;
+      padding: 6px 12px;
+      border-radius: 4px;
+    }
+
+    .dropdown-menu {
+      background-color: rgba(0,0,0,0.9);
+      color: white;
+    }
+
+    .center-container {
+      position: relative;
+      z-index: 2;
+      height: calc(100vh - 90px);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 0 20px;
+    }
+
+     .center-container2 {
+      position: relative;
+      z-index: 2;
+      height: auto;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    .center-container  h1 {
+      font-size: 45px;
+      font-weight: 1000;
+      margin-bottom: 10px;
+    }
+
+    .center-container h3 {
+      font-size: 20px;
+      font-weight: 500;
+    }
+    .form-control{
+        width: 400px;
+        color: transparent;
+    }
+    .p1{
+        font-size: 15px;
+        font-weight: 100;
+    }
+    .custom-btn3{
+         color: #fff;
+      background-color: #e50914;
+      font-weight: 600;
+      padding: 15px 20px;
+      border: none;
+      border-radius: 4px;
+    }
+    .big-input
+    {
+      height: 54px;
+      font-size: 1.2rem;
+      background-color: transparent;
+    }
+/*phase 2*/
+    .phase2
+    {
+    margin-left: 100px;
+    font-family: 'Noto Sans', sans-serif;
+    font-size: 100px;
+    margin-top: 20px;
+    }
+    .phase1
+    {
+    margin-left: 200px;
+    font-family: 'Noto Sans', sans-serif;
+    font-size: 100px;
+    margin-top: 20px;
+    }
+    .card
+    {
+    justify-content: space-evenly;
+    margin-left: 60px;
+    gap: 15px;
+    }
+    .hover1
+    {
+     transition: 0.5s;
+    }
+    .hover1:hover
+    {
+     transform: scale(1.1);
+    }
+
+    .card-container 
+    {
+      display: flex;
+      gap: 20px;              
+      padding: 40px; 
+      align-items: stretch;  
+      justify-content: center;
+    }
+    .card2 {
+      width: 275px;         
+      height: 260px; 
+      background: linear-gradient(160deg, #1a1a2e, #0f0f1c);
+      border-radius: 15px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+      margin-left: 50px;
+    }
+
+    .card2 h3 {
+      font-size: 1.3rem;
+      margin-bottom: 10px;
+    }
+
+    .card2 p {
+      color: #b3b3b3;
+      font-size: 0.95rem;
+      margin-bottom: 20px;
+    }
+
+    .card2 .icon 
+    {
+      font-size: 40px;
+      text-align: right;
+    }
+    .accordion
+    {
+    max-width: 1200px;   
+    width: 100%;        
+    margin: 50px auto;  
+    }
+
+    .accordion-button 
+    {
+    background-color: #17181c;
+    color: #ffffff;
+    }
+
+    .accordion-body
+    {
+    background-color: #17181c;
+    color: #ffffff;            
+    }
+
+    .accordion-item
+    {
+    border: none;
+    }
+
+    .accordion-button:not(.collapsed)
+    {
+    background-color: #17181c;
+    color: #ffffff;
+    }
+
+    .footer
+    {
+      background-color: #000;
+      color: #757575;
+      padding: 40px 15%;
+    }
+
+    .footer a
+    {
+      color: #757575;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    .footer a:hover
+    {
+      text-decoration: underline;
+    }
+
+    .footer .footer-top
+    {
+      margin-bottom:20px;
+      font-size: 16px;
+    }
+
+    .footer .footer-links
+    {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 15px;
+      margin-bottom: 20px;
+    }
+
+    .footer .language-select
+    {
+      margin: 20px 0;
+    }
+
+    .footer select 
+    {
+      background-color: transparent;
+      color: #757575;
+      border: 1px solid #757575;
+      padding: 5px 10px;
+      font-size: 14px;
+    }
+
+    .footer-bottom 
+    {
+      font-size: 14px;
+    }
